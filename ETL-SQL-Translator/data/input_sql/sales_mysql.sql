@@ -1,0 +1,7 @@
+CREATE TABLE sales (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  amount DECIMAL(10,2),
+  sold_at DATETIME
+);
+
+SELECT * FROM sales LIMIT 10;
